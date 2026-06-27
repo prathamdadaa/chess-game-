@@ -75,7 +75,7 @@ cd chess-game
 
 * **Pratham Dada** - Lead Developer and Creator - [              ]
 
-* ![Uploading image.png…]()
+  
 
 
 ---
@@ -83,3 +83,4 @@ cd chess-game
 ## 📄 License
 
 This project is open-source and available under the **[Insert License, e.g., MIT License]**.
+<img width="360" height="270" alt="image" src="https://github.com/user-attachments/assets/6fcf7ada-ab7d-4b7e-9d46-f905ced771ec" />
