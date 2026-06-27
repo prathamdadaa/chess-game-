@@ -75,6 +75,9 @@ cd chess-game
 
 * **Pratham Dada** - Lead Developer and Creator - [              ]
 
+* ![Uploading image.png…]()
+
+
 ---
 
 ## 📄 License
