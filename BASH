@@ -1,0 +1,5 @@
+dependencies:
+  flutter:
+    sdk: flutter
+  chess: ^0.2.6
+  flutter_chess_board: ^2.0.0
